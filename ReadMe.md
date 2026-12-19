@@ -1,18 +1,76 @@
-# 💫 About Me:
-# Hi, I'm Mushtaq 👋<br><br>### Data Scientist | AI Engineer | Machine Learning & Industrial AI<br><br>I'm a Data Scientist and AI Engineer passionate about building intelligent systems that solve real-world problems. My interests lie at the intersection of Artificial Intelligence, Machine Learning, Computer Vision, Predictive Maintenance, and Industrial Automation.<br><br>I enjoy transforming raw data into meaningful insights and developing practical AI solutions that make industrial processes smarter, more efficient, and more reliable.<br><br>## 🚀 What I'm Up To<br><br>🔭 **I'm currently working on:**  <br>Industrial AI applications, visual anomaly detection, predictive maintenance, and intelligent monitoring systems.<br><br>👯 **I'm looking to collaborate on:**  <br>Machine Learning, Deep Learning, Computer Vision, Industrial AI, and open-source AI projects.<br><br>🤝 **I'm looking for help with:**  <br>Building scalable AI solutions, advanced MLOps workflows, and practical AI automation systems.<br><br>🌱 **I'm currently learning:**  <br>Advanced Deep Learning, Vision Transformers, AI Agents, LLMs, and modern AI engineering practices.<br><br>💬 **Ask me about:**  <br>Python, Data Science, Machine Learning, Computer Vision, Predictive Maintenance, Time-Series Analysis, and Industrial AI.<br><br>⚡ **Fun fact:**  <br>I enjoy turning complex engineering problems into intelligent, data-driven solutions.<br><br>## 🛠️ Technologies & Tools<br><br>**Programming & Data Science**<br>- Python, SQL<br>- NumPy, Pandas, Scikit-learn<br>- Matplotlib, Seaborn<br><br>**AI & Deep Learning**<br>- PyTorch<br>- Computer Vision<br>- CNNs and Vision Transformers<br>- Anomaly Detection<br>- Feature Engineering<br><br>**Industrial AI & Predictive Maintenance**<br>- Time-Series Analysis<br>- Signal Processing<br>- Vibration Analysis<br>- Health Indicator Development<br>- Remaining Useful Life (RUL) Prediction<br>- Industrial IoT<br><br>**Engineering & MLOps**<br>- Git & GitHub<br>- Docker<br>- MLflow<br>- DVC<br>- REST APIs<br>- Data Pipelines<br><br>## 🔬 Featured Areas of Work<br><br>**Industrial Visual Anomaly Detection**<br><br>Exploring deep learning-based approaches for detecting manufacturing defects using computer vision and healthy-only anomaly detection.<br><br>**Predictive Maintenance & Condition Monitoring**<br><br>Developing data-driven approaches to monitor industrial equipment health using vibration signals, feature extraction, health indicators, and machine learning.<br><br>**Industrial Process Optimization**<br><br>Applying mathematical modelling, data analytics, and optimization techniques to improve industrial energy efficiency and operational performance.<br><br>**AI Automation**<br><br>Exploring intelligent agents, AI-powered workflows, and automation systems to reduce repetitive work and improve productivity.<br><br>## 🎯 My Philosophy<br><br>I believe AI engineering is not just about training models. It is about understanding the problem, working with real-world data, selecting the right methodology, evaluating results, and building reliable solutions that deliver practical value.<br><br>## 🤝 Let's Connect<br><br>I'm always interested in connecting with developers, researchers, data scientists, and AI engineers.<br><br>📧 Email: mushtaq.analytics@gmail.com<br>💼 LinkedIn: mushtaqahmad01<br>🐙 GitHub: <br><br>---<br><br>*Turning data into intelligence, and intelligence into real-world solutions.*
+79280578## 💫 About Me
 
+### Hi, I'm Mushtaq 
+**Data Scientist | AI Engineer**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mushtaqahmad01) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mushtaq.analytics@gmail.com) 
+Passionate about developing intelligent solutions using Machine Learning, Deep Learning, and Computer Vision to solve real-world engineering and industrial challenges.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mushtaqahmad101&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mushtaqahmad101&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mushtaqahmad101&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### 🚀 What I'm Up To
+
+🔭 Working on: Industrial AI, visual anomaly detection, and predictive maintenance.
+👯 Collaborating on: Machine Learning, Computer Vision, and open-source AI.
+🤝 Looking for help with: MLOps, scalable AI systems, and AI automation.
+🌱 Learning: Vision Transformers, AI Agents, LLMs, and advanced AI engineering.
+💬 Ask me about: Python, Data Science, Deep Learning, and Industrial AI.
+⚡ Fun fact: I love turning complex engineering problems into intelligent solutions.
+
+### 🔬 Interests
+
+Computer Vision • Anomaly Detection • Predictive Maintenance • Vibration Analysis • Industrial IoT • Time-Series Analysis • AI Agents • Process Optimization
+
+### 🛠️ Tech Stack
+
+**Languages & Data Science**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+**AI & Deep Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)
+
+**Visualization & Development**
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=python&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+**MLOps & Tools**
+
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mushtaqahmad01)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mushtaq.analytics@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mushtaqahmad101)
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mushtaqahmad101&show_icons=true&theme=dark&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=mushtaqahmad101&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mushtaqahmad101&layout=compact&theme=dark&hide_border=true" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=mushtaqahmad101&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mushtaqahmad101&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+<p align="center"><i>Turning data into intelligence, and intelligence into real-world solutions.</i></p>
